@@ -1,0 +1,26 @@
+{
+    "pack": {
+        "pack_format": 65,
+        "description": [
+            {
+                "text": "✨ ",
+                "color": "gold"
+            },
+            {
+                "text": "Čitšpø Language Pack",
+                "color": "light_purple"
+            },
+            {
+                "text": " ✨",
+                "color": "gold"
+            }
+        ]
+    },
+   "language": {
+      "cs_dc": {
+         "name": "Čitšpø",
+         "region": "Discord",
+         "bidirectional": false
+      }
+   }
+}
