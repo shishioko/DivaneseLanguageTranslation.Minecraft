@@ -1,0 +1,26 @@
+{
+    "pack": {
+        "pack_format": 97.1,
+        "description": [
+            {
+                "text": "✨ ",
+                "color": "gold"
+            },
+            {
+                "text": "Divanese Language Pack",
+                "color": "light_purple"
+            },
+            {
+                "text": " ✨",
+                "color": "gold"
+            }
+        ]
+    },
+   "language": {
+      "x_dy_mik": {
+         "name": "Dysøn",
+         "region": "Global",
+         "bidirectional": false
+      }
+   }
+}
